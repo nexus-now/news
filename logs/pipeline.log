@@ -11568,3 +11568,29 @@ PIPELINE COMPLETE: 2 stories in 26s
 PIPELINE COMPLETE: 2 stories in 29s
 [2026-11-29 23:32:55 UTC] Average quality: 5.0/10
 [2026-11-29 23:32:55 UTC] ============================================================
+[2026-11-30 20:41:16 UTC] ============================================================
+[2026-11-30 20:41:16 UTC] NEXUS NOW PIPELINE STARTING
+[2026-11-30 20:41:16 UTC] Gemini: YES
+[2026-11-30 20:41:16 UTC] Groq:   YES
+[2026-11-30 20:41:16 UTC] Twitter:YES
+[2026-11-30 20:41:16 UTC] ============================================================
+[2026-11-30 20:41:16 UTC] 
+[STEP 1] SCOUT — Trend Detection
+[2026-11-30 20:41:18 UTC] Scout: 2 topics selected
+[2026-11-30 20:41:18 UTC] 
+[STORY 1/2] TECHNOLOGY: artificial intelligence new developments
+[2026-11-30 20:41:18 UTC]   Agent=volt_technology Gen=47 AvgQ=5.0/10 Strategy=add_more_data_and_context
+[2026-11-30 20:41:18 UTC]   Written: 'Breaking: artificial intelligence new developments' Q=5.0
+[2026-11-30 20:41:19 UTC]   AEGIS: 🔍 UNVERIFIED ID=NN-2026-1130-204119-TEC-60192A
+[2026-11-30 20:41:26 UTC]   Published: {'website': 'success', 'twitter': 'error', 'instagram': 'skipped'}
+[2026-11-30 20:41:26 UTC]   Pausing 10s...
+[2026-11-30 20:41:36 UTC] 
+[STORY 2/2] BUSINESS: global stock markets economy update
+[2026-11-30 20:41:36 UTC]   Agent=titan_business Gen=0 AvgQ=5.0/10 Strategy=add_more_data_and_context
+[2026-11-30 20:41:37 UTC]   Written: 'Breaking: global stock markets economy update' Q=5.0
+[2026-11-30 20:41:37 UTC]   AEGIS: 🔍 UNVERIFIED ID=NN-2026-1130-204137-BIZ-DB9CAA
+[2026-11-30 20:41:45 UTC]   Published: {'website': 'success', 'twitter': 'error', 'instagram': 'skipped'}
+[2026-11-30 20:41:45 UTC] 
+PIPELINE COMPLETE: 2 stories in 29s
+[2026-11-30 20:41:45 UTC] Average quality: 5.0/10
+[2026-11-30 20:41:45 UTC] ============================================================
